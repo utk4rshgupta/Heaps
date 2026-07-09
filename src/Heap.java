@@ -28,7 +28,7 @@ import java.util.ArrayList;
             upheap(list.size()-1);
     }
     private void upheap(int index){
-        if(index == 0) return ;
+        if(index == 0) return ;                 // return if index is 0
         int p = parent(index);
         if(list.get(index).compareTo(list.get(p))<0){
             swap(index , p);
